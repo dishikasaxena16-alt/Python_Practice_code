@@ -22,8 +22,30 @@
 #     print("list isn't a palindrome")
 
 #3. program to count number of students with "A" grade in the following tuple then convert into list and sort from "A" to "D"
-grades = ("D", "C", "A", "A", "B", "B", "A")
-print("the no. of students with grade 'A' are", grades.count("A"))
-list = list(grades)
-list.sort()
-print(list)
+# grades = ("D", "C", "A", "A", "B", "B", "A")
+# print("the no. of students with grade 'A' are", grades.count("A"))
+# list = list(grades)
+# list.sort()
+# print(list)
+
+
+
+# n = int(input() . strip())
+# if n%2!=0 :
+#     print("Wierd")
+# elif 2<=n<=5 :
+#     print("Not Wierd")
+# elif 6<=n<=20 :
+#     print("Wierd")
+# else :
+#     print("Not Wierd")
+
+#dictionary in python
+info = {
+    "name" : "DishikaSaxena",
+    "CGPA" : "9.9",
+    "marks" : [98, 97, 99],
+    "Subjects" : ["python", "c", "java"],
+    }
+print(info)
+print(type(info))
